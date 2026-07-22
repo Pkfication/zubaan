@@ -1,0 +1,96 @@
+/* FAQ Section Styles */
+.faq-section {
+  padding-top: var(--space-lg);
+  padding-bottom: var(--space-lg);
+  background-color: var(--bg-secondary);
+  transition: background-color 0.5s ease;
+}
+
+/* Accordion Layout */
+.faq-accordion {
+  max-width: 800px;
+  margin: 3.5rem auto 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Individual Accordion Items */
+.faq-item {
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 0.5rem;
+  transition: var(--transition-smooth);
+}
+
+.faq-item:last-of-type {
+  border-bottom: none;
+}
+
+/* Summary Trigger styling */
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none; /* Hide default browser arrow */
+  cursor: pointer;
+  padding: 1.25rem 0.5rem;
+  font-family: var(--font-sans);
+  font-size: var(--fs-md);
+  font-weight: 500;
+  color: var(--text-primary);
+  outline: none;
+  user-select: none;
+  transition: color 0.3s ease;
+}
+
+/* Hide Safari default summary arrow */
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.faq-question:hover {
+  color: var(--accent);
+}
+
+/* Chevron Rotate Icon */
+.faq-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), color 0.3s ease;
+}
+
+.faq-question:hover .faq-icon {
+  color: var(--accent);
+}
+
+/* Open state chevron rotation */
+.faq-item[open] .faq-icon {
+  transform: rotate(180deg);
+  color: var(--accent);
+}
+
+/* Answer Paragraph styling */
+.faq-answer {
+  padding: 0 0.5rem 1.5rem;
+  font-size: var(--fs-sm);
+  line-height: 1.6;
+  color: var(--text-secondary);
+  animation: faq-slide-down 0.3s ease-out;
+}
+
+.faq-answer p {
+  margin: 0;
+}
+
+/* Keyframes for expand slide effect */
+@keyframes faq-slide-down {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

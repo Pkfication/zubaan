@@ -1,0 +1,249 @@
+/* Footer Section styling */
+.site-footer {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border-top: 1px solid var(--border-color);
+  padding-top: var(--space-lg);
+  padding-bottom: var(--space-sm);
+  font-size: var(--fs-sm);
+  transition: background-color 0.5s ease;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr 2fr;
+  gap: 3rem;
+  margin-bottom: var(--space-md);
+}
+
+@media (max-width: 991px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+/* Columns */
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.footer-col-title {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+
+.footer-brand-desc {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  font-weight: 300;
+}
+
+/* Info Lists */
+.footer-info-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.footer-info-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.footer-info-list .label {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.footer-info-list .value {
+  color: var(--text-secondary);
+  line-height: 1.5;
+  font-weight: 300;
+}
+
+/* Social links styling */
+.social-links {
+  margin-top: 0.5rem;
+}
+
+.social-link-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+}
+
+.social-link-icon:hover {
+  color: var(--accent);
+}
+
+/* Minimalist SVG Map Card */
+.map-card-wrapper {
+  width: 100%;
+}
+
+.map-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-primary);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-smooth);
+}
+
+.map-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(var(--accent-rgb), 0.2);
+}
+
+.map-card-visual {
+  width: 100%;
+  aspect-ratio: 5/3;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--bg-tertiary);
+}
+
+.map-svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* SVG Map thematic styling */
+.map-bg {
+  fill: var(--bg-tertiary);
+}
+
+.map-road {
+  stroke: var(--bg-secondary);
+  fill: none;
+  stroke-linecap: round;
+}
+
+.map-park {
+  fill: rgba(var(--accent-light-rgb), 0.06);
+  stroke: rgba(var(--accent-light-rgb), 0.12);
+  stroke-width: 1;
+}
+
+.map-pin-group {
+  cursor: pointer;
+}
+
+.map-pin {
+  fill: var(--accent);
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+}
+
+.map-pin-pulse {
+  fill: var(--accent);
+  opacity: 0.4;
+  transform-origin: 100px 65px;
+  animation: pulse-pin 2s infinite ease-out;
+}
+
+@keyframes pulse-pin {
+  0% {
+    transform: scale(0.5);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+.map-label {
+  font-size: 8px;
+  font-weight: 600;
+  fill: var(--text-primary);
+  letter-spacing: 0.05em;
+  font-family: var(--font-sans);
+}
+
+.map-card-details {
+  padding: 1rem;
+  background-color: var(--bg-primary);
+  border-top: 1px solid var(--border-color);
+}
+
+.map-details-title {
+  display: block;
+  font-weight: 500;
+  font-size: var(--fs-xs);
+  color: var(--text-primary);
+}
+
+.map-details-sub {
+  display: block;
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
+}
+
+/* Footer Bottom Divider and copyright */
+.footer-divider {
+  border: 0;
+  height: 1px;
+  background-color: var(--border-color);
+  margin-top: 4rem;
+  margin-bottom: 2rem;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  color: var(--text-muted);
+}
+
+.footer-bottom-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.bottom-link {
+  color: var(--text-muted);
+  transition: var(--transition-fast);
+}
+
+.bottom-link:hover {
+  color: var(--text-secondary);
+}
+
+@media (max-width: 576px) {
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .footer-bottom-links {
+    justify-content: center;
+  }
+}

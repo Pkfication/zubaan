@@ -1,0 +1,126 @@
+:root {
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  /* Font Sizes (Responsive via clamp) */
+  --fs-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.85rem);
+  --fs-sm: clamp(0.85rem, 0.8rem + 0.3vw, 0.95rem);
+  --fs-base: clamp(0.95rem, 0.9rem + 0.4vw, 1.05rem);
+  --fs-md: clamp(1.1rem, 1.05rem + 0.5vw, 1.25rem);
+  --fs-lg: clamp(1.35rem, 1.25rem + 0.7vw, 1.6rem);
+  --fs-xl: clamp(1.75rem, 1.6rem + 1vw, 2.2rem);
+  --fs-2xl: clamp(2.2rem, 1.95rem + 1.5vw, 3.2rem);
+  --fs-3xl: clamp(2.8rem, 2.35rem + 2.5vw, 4.5rem);
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 8rem;
+
+  /* Transitions */
+  --transition-smooth: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-bounce: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Layout */
+  --header-height: 90px;
+  --header-height-mobile: 76px;
+  --container-width: 1200px;
+  --container-padding: 24px;
+
+  /* Theme: Dark (Default) Colors */
+  --bg-primary: #120e0c; /* Deep Espresso Charcoal */
+  --bg-secondary: #1a1411; /* Muted Dark Clay */
+  --bg-tertiary: #231c18;
+  --text-primary: #f4efe9; /* Soft Warm Cream */
+  --text-secondary: #c9bda7; /* Warm Sand Gray */
+  --text-muted: #8e8071;
+  --accent: #d35400; /* Terracotta */
+  --accent-rgb: 211, 84, 0;
+  --accent-light: #e67e22; /* Warm Amber */
+  --accent-light-rgb: 230, 126, 34;
+  --accent-glow: rgba(211, 84, 0, 0.15);
+  
+  --border-color: rgba(244, 239, 233, 0.08);
+  --input-bg: #1c1613;
+  --toast-bg: #1a1411;
+  --toast-border: rgba(211, 84, 0, 0.3);
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.3);
+  --shadow-md: 0 6px 16px rgba(0,0,0,0.4);
+  --shadow-lg: 0 16px 36px rgba(0,0,0,0.5);
+  
+  --overlay-bg: rgba(18, 14, 12, 0.7);
+  --scrollbar-thumb: #3a2e26;
+  --scrollbar-track: #120e0c;
+
+  color-scheme: dark;
+}
+
+/* Light Theme variables - system override if preferred */
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg-primary: #FAF6F0; /* Soft Warm Cream */
+    --bg-secondary: #F0E8DC; /* Warm Sand */
+    --bg-tertiary: #E6DBC9;
+    --text-primary: #1F1713; /* Deep Espresso */
+    --text-secondary: #5C5046; /* Muted Dark Taupe */
+    --text-muted: #8A7A6E;
+    --accent: #C0392B; /* Terracotta Red */
+    --accent-rgb: 192, 57, 43;
+    --accent-light: #D35400;
+    --accent-light-rgb: 211, 84, 0;
+    --accent-glow: rgba(192, 57, 43, 0.08);
+
+    --border-color: rgba(31, 23, 19, 0.08);
+    --input-bg: #FFFFFF;
+    --toast-bg: #FFFFFF;
+    --toast-border: rgba(192, 57, 43, 0.2);
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+    --shadow-md: 0 6px 16px rgba(31, 23, 19, 0.06);
+    --shadow-lg: 0 16px 36px rgba(31, 23, 19, 0.1);
+
+    --overlay-bg: rgba(250, 246, 240, 0.75);
+    --scrollbar-thumb: #C8BDB0;
+    --scrollbar-track: #FAF6F0;
+
+    color-scheme: light;
+  }
+}
+
+/* Light Theme variables - explicit user selection */
+:root[data-theme="light"] {
+  --bg-primary: #FAF6F0; /* Soft Warm Cream */
+  --bg-secondary: #F0E8DC; /* Warm Sand */
+  --bg-tertiary: #E6DBC9;
+  --text-primary: #1F1713; /* Deep Espresso */
+  --text-secondary: #5C5046; /* Muted Dark Taupe */
+  --text-muted: #8A7A6E;
+  --accent: #C0392B; /* Terracotta Red */
+  --accent-rgb: 192, 57, 43;
+  --accent-light: #D35400;
+  --accent-light-rgb: 211, 84, 0;
+  --accent-glow: rgba(192, 57, 43, 0.08);
+
+  --border-color: rgba(31, 23, 19, 0.08);
+  --input-bg: #FFFFFF;
+  --toast-bg: #FFFFFF;
+  --toast-border: rgba(192, 57, 43, 0.2);
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+  --shadow-md: 0 6px 16px rgba(31, 23, 19, 0.06);
+  --shadow-lg: 0 16px 36px rgba(31, 23, 19, 0.1);
+
+  --overlay-bg: rgba(250, 246, 240, 0.75);
+  --scrollbar-thumb: #C8BDB0;
+  --scrollbar-track: #FAF6F0;
+
+  color-scheme: light;
+}
